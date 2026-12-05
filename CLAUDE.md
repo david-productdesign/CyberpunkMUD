@@ -58,6 +58,8 @@ On macOS, Colima must be running first (`colima start`).
 - Do all work on the local `dev` branch, which tracks `origin/dev`. Check the current
   branch before editing and switch to `dev` if needed. Never edit `main` directly.
 - Commit on `dev` only when asked.
+- Push every commit on `dev` to `origin/dev` straight after making it, so GitHub always
+  matches the local branch.
 - Merge `dev` into `main` and push to the remote only after the changes have been tested
   locally and approved.
 
