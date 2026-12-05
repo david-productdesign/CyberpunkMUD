@@ -53,6 +53,14 @@ On macOS, Colima must be running first (`colima start`).
 - **Security limits** live in `src/net/limits.js`. Env-tunable ones use `MUD_*` variables and
   must be documented in README's Limits table. Keep `test/limits.test.js` passing.
 
+## Branches
+
+- Do all work on the local `dev` branch, which tracks `origin/dev`. Check the current
+  branch before editing and switch to `dev` if needed. Never edit `main` directly.
+- Commit on `dev` only when asked.
+- Merge `dev` into `main` and push to the remote only after the changes have been tested
+  locally and approved.
+
 ## Tests
 
 `test/smoke.test.js` and `test/limits.test.js` seed a temporary database, spawn `server.js`
